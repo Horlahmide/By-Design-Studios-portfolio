@@ -11,27 +11,27 @@ export const services: ServiceItem[] = [
     number: "01",
     title: "YouTube Vlog Editing & Creative Direction",
     description:
-      "End-to-end creative direction and post-production for YouTubers—covering content planning, video ideation, intentional narrative storytelling, retention pacing, and clean, personality-driven edits.",
+      "Intentional storytelling, pacing, and clean personality-driven edits.",
   },
   {
     id: "service-02",
     number: "02",
     title: "Short-Form Video Editing",
     description:
-      "High-retention vertical edits (9:16) crafted for Instagram Reels, TikTok, and YouTube Shorts—combining scroll-stopping opening hooks, dynamic captions, rhythmic cuts, and punchy sound design.",
+      "High-retention 9:16 cuts for Reels, TikTok, and YouTube Shorts.",
   },
   {
     id: "service-03",
     number: "03",
-    title: "Talking Head Video Editing & Podcast",
+    title: "Talking Head & Podcast Editing",
     description:
-      "Crisp multi-camera synchronization, dialogue cleanup, audio leveling, visual B-roll callouts, and seamless pacing that keeps educational, commentary, and video podcast audiences engaged.",
+      "Crisp dialogue polish, multi-cam sync, and seamless B-roll pacing.",
   },
   {
     id: "service-04",
     number: "04",
-    title: "Thumbnail Design & Channel Packaging",
+    title: "Thumbnail Design & Packaging",
     description:
-      "Scroll-stopping YouTube thumbnail design, custom opening title sequences, and cohesive visual packaging engineered to earn the click and reinforce your recognizable creator identity.",
+      "Scroll-stopping thumbnails and custom openers built to earn the click.",
   },
 ];

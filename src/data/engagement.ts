@@ -4,7 +4,6 @@ export interface EngagementModel {
   badge: string;
   title: string;
   description: string;
-  suitableFor: string;
   isPopular?: boolean;
 }
 
@@ -12,12 +11,10 @@ export const engagementModels: EngagementModel[] = [
   {
     id: "model-01",
     modelNumber: "MODEL 01",
-    badge: "[FLEXIBLE SCOPE]",
+    badge: "[FLEXIBLE]",
     title: "One-Time Project",
     description:
-      "Dedicated editing, storytelling, or thumbnail packaging for a single flagship YouTube video, pilot episode, or standalone campaign.",
-    suitableFor:
-      "Special uploads, channel relaunches, or creators testing a first collaboration together.",
+      "Dedicated editing or packaging for a single flagship video or launch.",
     isPopular: false,
   },
   {
@@ -26,20 +23,16 @@ export const engagementModels: EngagementModel[] = [
     badge: "[MOST POPULAR]",
     title: "Monthly Collaboration",
     description:
-      "Consistent weekly or bi-weekly video editing turnaround, ongoing creative direction, and reliable delivery built around your upload schedule.",
-    suitableFor:
-      "Active YouTubers and content creators publishing regular long-form or short-form content every month.",
+      "Consistent weekly or bi-weekly edits aligned to your upload schedule.",
     isPopular: true,
   },
   {
     id: "model-03",
     modelNumber: "MODEL 03",
-    badge: "[CREATIVE PARTNER]",
+    badge: "[PARTNER]",
     title: "Long-Term Partnership",
     description:
-      "Deep, ongoing creative partnership combining content planning, video ideation, full-channel editing (vlogs, talking head, Shorts), and thumbnail packaging.",
-    suitableFor:
-      "Growing creator brands looking for a dedicated post-production partner to scale their channel long-term.",
+      "Ongoing creative direction, full-channel editing, and thumbnail packaging.",
     isPopular: false,
   },
 ];

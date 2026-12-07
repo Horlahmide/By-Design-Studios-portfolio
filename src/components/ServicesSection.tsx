@@ -4,9 +4,9 @@ import { ArrowForwardIcon, ArrowOutwardIcon } from "@/components/Icons";
 
 export default function ServicesSection() {
   return (
-    <section id="services" className="w-full max-w-[1400px] mx-auto px-6 md:px-12 py-20 lg:py-28 border-b border-border-light">
+    <section id="services" className="w-full max-w-[1400px] mx-auto px-6 md:px-12 py-14 lg:py-20 border-b border-border-light">
       {/* Section Header */}
-      <div data-reveal className="mb-12 lg:mb-16">
+      <div data-reveal className="mb-8 lg:mb-10">
         <span className="font-mono text-xs uppercase tracking-[0.1em] text-accent font-medium block mb-3">
           09 // SERVICES / POST-PRODUCTION
         </span>
@@ -29,7 +29,7 @@ export default function ServicesSection() {
         {services.map((service) => (
           <div
             key={service.id}
-            className="py-8 lg:py-10 border-b border-border-subtle grid grid-cols-1 md:grid-cols-12 gap-5 md:gap-6 items-center group transition-colors hover:bg-surface-container/20 px-2 sm:px-4"
+            className="py-5 lg:py-6 border-b border-border-subtle grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-6 items-center group transition-colors hover:bg-surface-container/20 px-2 sm:px-4"
           >
             {/* Service Number & Title */}
             <div className="md:col-span-5 flex items-start gap-4 sm:gap-5">
